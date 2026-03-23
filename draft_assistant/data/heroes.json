@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Juggernaut",
+    "primary_role": "carry",
+    "roles": ["carry"],
+    "lanes": ["safe"],
+    "tags": ["right_click", "sustain"]
+  },
+  {
+    "name": "Axe",
+    "primary_role": "offlane",
+    "roles": ["offlane"],
+    "lanes": ["offlane"],
+    "tags": ["initiator", "tank"]
+  },
+  {
+    "name": "Lion",
+    "primary_role": "hard_support",
+    "roles": ["hard_support", "soft_support"],
+    "lanes": ["safe", "offlane"],
+    "tags": ["stunner", "nuker"]
+  },
+  {
+    "name": "Magnus",
+    "primary_role": "offlane",
+    "roles": ["offlane", "mid"],
+    "lanes": ["offlane", "mid"],
+    "tags": ["initiator", "teamfight"]
+  },
+  {
+    "name": "Phantom Assassin",
+    "primary_role": "carry",
+    "roles": ["carry"],
+    "lanes": ["safe"],
+    "tags": ["right_click"]
+  },
+  {
+    "name": "Vengeful Spirit",
+    "primary_role": "soft_support",
+    "roles": ["soft_support", "hard_support"],
+    "lanes": ["safe", "offlane"],
+    "tags": ["stunner", "save"]
+  },
+  {
+    "name": "Viper",
+    "primary_role": "mid",
+    "roles": ["mid", "offlane"],
+    "lanes": ["mid", "offlane"],
+    "tags": ["lane_dominator"]
+  },
+  {
+    "name": "Undying",
+    "primary_role": "soft_support",
+    "roles": ["soft_support", "offlane"],
+    "lanes": ["offlane", "safe"],
+    "tags": ["lane_dominator"]
+  },
+  {
+    "name": "Enigma",
+    "primary_role": "offlane",
+    "roles": ["offlane"],
+    "lanes": ["offlane", "jungle"],
+    "tags": ["teamfight"]
+  },
+  {
+    "name": "Skywrath Mage",
+    "primary_role": "soft_support",
+    "roles": ["soft_support"],
+    "lanes": ["mid", "safe"],
+    "tags": ["nuker"]
+  },
+
+  {
+    "name": "Anti-Mage",
+    "primary_role": "carry",
+    "roles": ["carry"],
+    "lanes": ["safe"],
+    "tags": ["right_click", "farming"]
+  },
+  {
+    "name": "Sven",
+    "primary_role": "carry",
+    "roles": ["carry"],
+    "lanes": ["safe"],
+    "tags": ["right_click", "stunner"]
+  },
+  {
+    "name": "Faceless Void",
+    "primary_role": "carry",
+    "roles": ["carry"],
+    "lanes": ["safe", "offlane"],
+    "tags": ["teamfight", "right_click"]
+  },
+  {
+    "name": "Spectre",
+    "primary_role": "carry",
+    "roles": ["carry"],
+    "lanes": ["safe"],
+    "tags": ["late_game", "right_click"]
+  },
+
+  {
+    "name": "Shadow Fiend",
+    "primary_role": "mid",
+    "roles": ["mid"],
+    "lanes": ["mid"],
+    "tags": ["nuker", "right_click"]
+  },
+  {
+    "name": "Queen of Pain",
+    "primary_role": "mid",
+    "roles": ["mid"],
+    "lanes": ["mid"],
+    "tags": ["nuker", "mobile"]
+  },
+  {
+    "name": "Lina",
+    "primary_role": "mid",
+    "roles": ["mid", "soft_support"],
+    "lanes": ["mid", "safe"],
+    "tags": ["nuker", "stunner"]
+  },
+  {
+    "name": "Storm Spirit",
+    "primary_role": "mid",
+    "roles": ["mid"],
+    "lanes": ["mid"],
+    "tags": ["mobile", "pickoff"]
+  },
+  {
+    "name": "Templar Assassin",
+    "primary_role": "mid",
+    "roles": ["mid"],
+    "lanes": ["mid"],
+    "tags": ["right_click", "burst"]
+  },
+
+  {
+    "name": "Tidehunter",
+    "primary_role": "offlane",
+    "roles": ["offlane"],
+    "lanes": ["offlane"],
+    "tags": ["teamfight", "tank"]
+  },
+  {
+    "name": "Centaur Warrunner",
+    "primary_role": "offlane",
+    "roles": ["offlane"],
+    "lanes": ["offlane"],
+    "tags": ["tank", "initiator"]
+  },
+  {
+    "name": "Sand King",
+    "primary_role": "offlane",
+    "roles": ["offlane", "soft_support"],
+    "lanes": ["offlane", "safe"],
+    "tags": ["initiator", "stunner"]
+  },
+  {
+    "name": "Beastmaster",
+    "primary_role": "offlane",
+    "roles": ["offlane"],
+    "lanes": ["offlane"],
+    "tags": ["push", "zoo"]
+  },
+
+  {
+    "name": "Crystal Maiden",
+    "primary_role": "hard_support",
+    "roles": ["hard_support", "soft_support"],
+    "lanes": ["safe", "offlane"],
+    "tags": ["mana_regen", "nuker"]
+  },
+  {
+    "name": "Witch Doctor",
+    "primary_role": "soft_support",
+    "roles": ["soft_support", "hard_support"],
+    "lanes": ["safe", "offlane"],
+    "tags": ["stunner", "sustain"]
+  },
+  {
+    "name": "Rubick",
+    "primary_role": "soft_support",
+    "roles": ["soft_support"],
+    "lanes": ["safe", "offlane", "mid"],
+    "tags": ["utility", "nuker"]
+  },
+  {
+    "name": "Dazzle",
+    "primary_role": "soft_support",
+    "roles": ["soft_support", "hard_support"],
+    "lanes": ["safe", "offlane"],
+    "tags": ["save", "sustain"]
+  },
+  {
+    "name": "Lich",
+    "primary_role": "hard_support",
+    "roles": ["hard_support", "soft_support"],
+    "lanes": ["safe", "offlane"],
+    "tags": ["lane_dominator", "nuker"]
+  }
+]

@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: dota2-draft-assistant
+Version: 0.1.0
+Summary: Rule-based Dota 2 draft assistant CLI
+Author-email: Draft Assistant <example@example.com>
+Requires-Python: >=3.10

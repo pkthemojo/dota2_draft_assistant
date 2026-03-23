@@ -1,0 +1,84 @@
+{
+  "counters": {
+    "axe": {
+      "phantom_assassin": 3.0,
+      "juggernaut": 1.0,
+      "undying": 0.5
+    },
+    "viper": {
+      "axe": 1.0,
+      "phantom_assassin": 2.0,
+      "enigma": 0.5
+    },
+    "juggernaut": {
+      "viper": 1.0,
+      "skywrath_mage": 1.5
+    },
+    "lion": {
+      "phantom_assassin": 1.5,
+      "enigma": 2.0
+    },
+    "vengeful_spirit": {
+      "enigma": 3.0
+    },
+    "undying": {
+      "axe": 1.0,
+      "enigma": 0.5
+    },
+    "magnus": {
+      "phantom_assassin": 0.5,
+      "enigma": 1.0
+    }
+  },
+  "synergies": {
+    "magnus": {
+      "juggernaut": 3.0,
+      "phantom_assassin": 2.5,
+      "viper": 1.0
+    },
+    "vengeful_spirit": {
+      "phantom_assassin": 1.5,
+      "viper": 1.0,
+      "juggernaut": 1.0
+    },
+    "lion": {
+      "axe": 1.0,
+      "magnus": 1.0
+    },
+    "undying": {
+      "axe": 1.0
+    },
+    "juggernaut": {
+      "magnus": 2.5,
+      "vengeful_spirit": 1.0
+    }
+  },
+  "lane_counters": {
+    "juggernaut": {
+      "axe": 2.5,
+      "undying": 1.0
+    },
+    "viper": {
+      "axe": 2.0,
+      "phantom_assassin": 2.5,
+      "enigma": 1.5
+    },
+    "undying": {
+      "axe": 2.5,
+      "phantom_assassin": 1.5
+    },
+    "axe": {
+      "phantom_assassin": 2.5,
+      "juggernaut": 1.0
+    },
+    "lion": {
+      "phantom_assassin": 1.0,
+      "viper": 0.5
+    },
+    "vengeful_spirit": {
+      "phantom_assassin": 1.0,
+      "enigma": 1.0
+    }
+  }
+}
+
